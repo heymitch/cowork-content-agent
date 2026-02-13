@@ -1,0 +1,19 @@
+{
+  "name": "content-agent-marketplace",
+  "owner": {
+    "name": "Mitch Harris",
+    "url": "https://github.com/heymitch"
+  },
+  "metadata": {
+    "description": "Content Agent — your AI content strategist. Voice-matched content creation, quality checking, and auto-publishing.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "content-agent",
+      "description": "AI content strategist with voice training, multi-platform generation, quality pipeline, and auto-publishing. 8 skills.",
+      "version": "1.0.0",
+      "source": "./plugins/content-agent"
+    }
+  ]
+}

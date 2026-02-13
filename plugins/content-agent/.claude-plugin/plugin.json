@@ -1,0 +1,10 @@
+{
+  "name": "content-agent",
+  "version": "1.0.0",
+  "description": "Content Agent — AI content strategist with voice training, multi-platform generation, quality pipeline, and auto-publishing.",
+  "author": {
+    "name": "Mitch Harris"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["content", "writing", "voice", "linkedin", "twitter", "publishing"]
+}
